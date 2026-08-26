@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# HallDetect runtime artifacts
+logs/
+*.log
+*.bak
+
+# Model weights are large; download them with download_models.py
+data/m_models/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

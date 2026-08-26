@@ -278,7 +278,8 @@ class QwenScore:
             outputs = self.embed_model(**inputs)
             # Mean pooling for sentence embedding
             embeddings = outputs.last_hidden_state.mean(dim=1)
-    
+        return copy.deepcopy(np.array(embeddings).squeeze())
+
     def score(self, text:str, answer:str):
         answer_embedding = self._get_embeddings(answer)
         text_embedding = self._get_embeddings(text)
@@ -409,5 +410,6 @@ if __name__ == "__main__":
     cot_scorer = CoTLLMScorer()
     nli_scorer = NLIScorer()
 
-    print("COT LLM hallucination score:", cot_scorer.score(answer, source))
-    print("NLI-based hallucination score:", nli_scorer.score(answer, source))
+    # Both scorers take (source, answer) in that order.
+    print("COT LLM hallucination score:", cot_scorer.score(source, answer))
+    print("NLI-based hallucination score:", nli_scorer.score(source, answer))

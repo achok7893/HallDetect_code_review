@@ -97,6 +97,12 @@ logging.basicConfig(filename=f"./logs/timing_{timestamp}.log", level=logging.INF
 
 if __name__=="__main__":
 
+    # Number of observations to evaluate per dataset.
+    # None = full dataset; override with HALLDETECT_N_OBS=<int> for a quick run.
+    import os as _os
+    _n = _os.environ.get("HALLDETECT_N_OBS")
+    nb_limit_observations = int(_n) if _n else None
+
     logging.info("Loading datasets")
     exp_names_datasets = [("20260125_baselines_gemma_tofueval",load_tofueval),
                           ("20260125_baselines_gemma_cnndm", load_mturk_cnndm),

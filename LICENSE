@@ -1,0 +1,33 @@
+HallDetect — Research-Use-Only License
+======================================
+
+Copyright (c) 2026 Achir Oukelmoun, Nasredine Semmar, Gael de Chalendar,
+CEA LIST.
+
+This software and the accompanying FED_score implementation ("the Software")
+accompany the paper "Decomposed Entailment for Factuality Checking and
+Hallucination Detection" and are released FOR RESEARCH USE ONLY, consistent
+with the access conditions of the underlying datasets and pretrained models.
+
+Permission is hereby granted, free of charge, to any person or organization to
+use, copy, and modify the Software for non-commercial academic research and
+educational purposes, subject to the following conditions:
+
+1. The above copyright notice, this permission notice, and an attribution to
+   the accompanying paper shall be included in all copies or substantial
+   portions of the Software.
+2. The Software may not be used for commercial purposes without the prior
+   written permission of the copyright holders.
+3. Use of third-party datasets and models downloaded via this Software remains
+   subject to their respective licenses and terms of use.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.
+
+HallDetect is a research tool, not a certified safety system. A high FED_score
+indicates intrinsic consistency with a supplied source, not real-world truth.
+It should support, not replace, human oversight in any decision-critical use.
